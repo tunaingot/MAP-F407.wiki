@@ -1,6 +1,6 @@
 # USBメモリのファイル階層
 <p align="center">
-<img width="500" src="images/filetree.png" />
+<img width="300" src="images/filetree.png" />
 </p>
 
 本製品はオーディオとMIDIを扱うことができます。<br>
